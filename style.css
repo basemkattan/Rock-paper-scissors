@@ -1,0 +1,144 @@
+* {
+  user-select: none;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0%;
+  margin: 0;
+  height: 100vh;
+  position: relative;
+}
+#game {
+  display: flex;
+  justify-content: space-between;
+  width: 100vw;
+  min-width: 760px;
+}
+#rightside {
+  overflow-y: auto;
+  height: 210px;
+}
+#rightside::-webkit-scrollbar {
+  display: none;
+}
+#leftside {
+  overflow-y: auto;
+  height: 210px;
+}
+#leftside::-webkit-scrollbar {
+  display: none;
+}
+.group {
+  width: 380px;
+}
+#buttons {
+  position: absolute;
+  top: 0;
+  height: 200px;
+  max-height: 200px;
+  display: flex;
+  cursor: pointer;
+}
+#startbutton {
+  background-color: white;
+  border: none;
+  display: inline-block;
+  cursor: pointer;
+  font-family: "Butcherman", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 60px;
+  color: red;
+  height: fit-content;
+
+}
+#startbutton:hover {
+  scale: 0.95;
+}
+#rspContainer {
+  height: 200px;
+}
+#paperpicture {
+  transition: scale .1s ease;
+}
+#rockpicture {
+  transition: scale .1s ease;
+}
+#scissorspicture {
+  transition: scale .1s ease;
+}
+#paperpicture:active {
+  scale: 0.85;
+}
+#rockpicture:active {
+  scale: 0.85;
+}
+#scissorspicture:active {
+  scale: 0.85;
+}
+#paperpicture:hover {
+  scale: 0.95;
+}
+#rockpicture:hover {
+  scale: 0.95;
+}
+#scissorspicture:hover {
+  scale: 0.95;
+}
+
+
+
+.numbers {
+  position: absolute;
+  top: 35%;
+  left: 50%;
+  font-size: 400px;
+  transform: translate(-50%, -50%);
+  transform-origin: center center;
+  font-family: "Butcherman";
+  z-index: 1;
+  color: red;
+}
+#youwon,
+#youlose {
+  display: inline;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  font-size: 200px;
+  line-height: 200px;
+  transform: translate(-50%, -50%);
+  font-family: "Butcherman";
+  z-index: 1;
+  color: red;
+  text-align: center;
+}
+#draw {
+  display: inline;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  font-size: 200px;
+  line-height: 200px;
+  transform: translate(-50%, -50%);
+  font-family: "Butcherman";
+  z-index: 1;
+  color: red;
+  text-align: center;
+}
+
+@keyframes spin {
+  from {
+    transform: translatey(0%);
+  }
+  to {
+    transform: translatey(-100%);
+  }
+}
+
+.spin3 {
+  animation: spin 600ms 8 linear;
+}

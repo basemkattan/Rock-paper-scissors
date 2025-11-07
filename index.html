@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@100..900&family=Butcherman&family=Kufam:ital,wght@0,400..900;1,400..900&family=Noto+Sans+Bhaiksuki&display=swap"
+      rel="stylesheet"
+    />
+    <title>Document</title>
+  </head>
+  <body>
+    <div style="display: none" class="numbers" id="numthree">3</div>
+    <div style="display: none" class="numbers" id="numtwo">2</div>
+    <div style="display: none" class="numbers" id="numone">1</div>
+    <div style="display: none" id="youwon">You won</div>
+    <div style="display: none" id="youlose">You lose</div>
+    <div style="display: none" id="draw">draw</div>
+    <div id="buttons">
+      <button id="startbutton">start</button>
+      <div style="display: none" id="rpsImgsContainer">
+        <img id="paperpicture" src="./paper.jpg" />
+        <img id="rockpicture" src="./rock.jpg" />
+        <img id="scissorspicture" src="./scissors.jpg" />
+      </div>
+    </div>
+    <div id="game">
+      <div id="leftside">
+        <div id="lll" class="group">
+          <img id="leftimg1" src="./left side paper.png" />
+          <img id="leftimg2" src="./left side rock.png" />
+          <img id="leftimg3" src="./left side scissers.png" />
+        </div>
+        <div class="group">
+          <img id="leftimg4" src="./left side paper.png" />
+          <img id="leftimg5" src="./left side rock.png" />
+          <img id="leftimg6" src="./left side scissers.png" />
+        </div>
+      </div>
+
+      <div id="rightside">
+        <div class="group">
+          <img id="rightimg1" src="./right side pappers.jpg" />
+          <img id="rightimg2" src="./right side rock.jpg" />
+          <img id="rightimg3" src="./right side scissors.jpg" />
+        </div>
+        <div class="group">
+          <img id="rightimg4" src="./right side pappers.jpg" />
+          <img id="rightimg5" src="./right side rock.jpg" />
+          <img id="rightimg6" src="./right side scissors.jpg" />
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="./script.js"></script>
+</html>
